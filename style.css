@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    height: 80px;
+}
+
+.header-logo-section{
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon{
+    width: 40px;
+    margin-right: 10px;
+}
+
+.logo-button{
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.logo-button:hover{
+    background-color: royalblue;
+    color: white;
+    border-color: royalblue;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.main-layout{
+    display: flex;
+    min-height: calc(100vh - 140px);
+}
+
+.sidebar{
+    width: 250px;
+    background-color: #f4f4f4;
+    padding: 20px 0;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar-item{
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.sidebar-btn{
+    width: 100%;
+    border: none;
+    background: white;
+    padding: 15px 20px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.sidebar-btn:hover{
+    background-color: royalblue;
+    color: white;
+}
+
+.content-container{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.email-list{
+    width: 90%;
+    max-width: 600px;
+}
+
+.email-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 18px 25px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.email-item.title{
+    border-top-left-radius: 14.8px;
+    border-top-right-radius: 14.8px;
+}
+
+.email-item:hover{
+    background-color: royalblue;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.footer{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f4;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.list{
+    word-spacing: 30px;
+}
